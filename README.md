@@ -25,6 +25,12 @@ Application à concevoir pour organiser un catalogue de films et de vidéos.
 ## Statut
 🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
 
+## Guide pratique
+- [Publier une vidéo personnelle sur PeerTube](TUTORIEL.md)
+- [Fiche de publication et de droits](docs/fiche-publication.md)
+
+Les services d’hébergement ont leurs propres coûts et règles; aucun média n’est fourni.
+
 ## Classement et suivi
 
 - **Catégorie :** Logiciel
